@@ -1,0 +1,6 @@
+/kiosk.sqlite3*
+/kiosk_agent.ipynb
+/session_13_kiosk_agent.pdf
+.env*
+.ipynb_checkpoints/
+.DS_Store
